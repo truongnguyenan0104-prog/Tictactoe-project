@@ -1,6 +1,12 @@
 #include <iostream>
-using namespace std;
-int main(){
-cout<<" Welcome to Tictactoe - Project\n";
+#include "Board.h"
 
+using namespace std;
+
+int main()
+{
+    initializeBoard();
+    displayBoard();
+
+    return 0;
 }
